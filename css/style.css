@@ -35,7 +35,7 @@ header {
     border-bottom: 3px solid var(--gold);
 }
 
-header > a {
+.logo {
     color: #22deff;
     font-size: 1.4rem;
     font-weight: bold;
